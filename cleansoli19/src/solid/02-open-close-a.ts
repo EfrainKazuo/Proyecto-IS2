@@ -1,8 +1,8 @@
 import { PhotosService, PostService, TodoService } from './02-open-close-b';
-import { HttpCliente } from './02-open-close-c';
+import { HttpClient } from './02-open-close-c';
 
 (async () => {
-    const httpClient = new HttpCliente();
+    const httpClient = new HttpClient();
 
 
     const todoService = new TodoService(httpClient);

@@ -1,11 +1,11 @@
 // Hay que agregar la dependencia de axios ```yarn add axios```
 //import axios from 'axios';
 
-import { HttpCliente } from "./02-open-close-c";
+import { HttpClient } from "./02-open-close-c";
 
 
 export class TodoService { 
-    constructor(private http: HttpCliente) {
+    constructor(private http: HttpClient) {
         
     }
 
@@ -17,7 +17,7 @@ export class TodoService {
 
 
 export class PostService {
-    constructor(private http: HttpCliente) {
+    constructor(private http: HttpClient) {
         
     }
 
@@ -29,7 +29,7 @@ export class PostService {
 
 
 export class PhotosService {
-    constructor(private http: HttpCliente) {
+    constructor(private http: HttpClient) {
         
     }
 
